@@ -1,0 +1,21 @@
+# Build outputs (compile cleanly via .\build.ps1 or download from Releases)
+SequoiaDock.exe
+*.pdb
+*.exe
+*.dll
+
+# Local user configuration & runtime artifacts
+config.xml
+config.ini
+*.log
+
+# IDE & OS temporary files
+.vs/
+.vscode/
+.idea/
+bin/
+obj/
+Thumbs.db
+Desktop.ini
+*.user
+*.suo
