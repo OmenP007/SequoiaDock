@@ -20,6 +20,14 @@
 
 SequoiaDock replaces the traditional Windows 11 taskbar with a floating **Apple Liquid Glass / macOS Sequoia Dock** while keeping your **native Windows 11 app icons**, full Win32/DWM window integration, and a dynamic **macOS metallic mesh Trash** icon.
 
+<div align="center">
+
+### Live Preview
+
+![SequoiaDock Live Demo — Liquid Glass Magnification, DWM 60fps Previews & Control Center](assets/demo.gif)
+
+</div>
+
 Built purely with **C#, WPF, Win32, DWM, and CoreAudio COM** — it compiles in ~1 second using Windows 11's stock `.NET Framework 4.8` compiler (`csc.exe`) with **zero NuGet packages and zero SDK downloads**.
 
 ## Why SequoiaDock?

@@ -20,6 +20,14 @@
 
 SequoiaDock transforme la barre des tâches Windows 11 en un **Dock flottant Liquid Glass** inspiré de macOS Sequoia et Sonoma, tout en conservant les **logos Windows 11 natifs** de vos applications, une intégration système complète et la **corbeille métallique macOS** dynamique.
 
+<div align="center">
+
+### Démo en direct
+
+![Démo animée SequoiaDock — Effet loupe Liquid Glass, aperçus DWM 60 fps et Centre de contrôle](assets/demo.gif)
+
+</div>
+
 ## Pourquoi SequoiaDock ?
 
 | Fonctionnalité | **SequoiaDock** | Docks tiers classiques |
