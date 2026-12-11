@@ -88,14 +88,16 @@ Built purely with **C#, WPF, Win32, DWM, and CoreAudio COM** — it compiles in 
 1. Download **`SequoiaDock.exe`** from [**GitHub Releases**](https://github.com/OmenP007/SequoiaDock/releases/latest).
 2. Double-click `SequoiaDock.exe`.
 
-### Option 2 — Build from Source (Zero SDK Needed)
-Compiles directly with Windows 11's built-in `.NET Framework 4.8` C# compiler (`csc.exe`):
+### Option 2 — Build from Source (Zero SDK Needed — or Standard `.csproj`)
+Compiles directly with Windows 11's built-in `.NET Framework 4.8` C# compiler (`csc.exe`) with zero SDKs installed:
 
 ```powershell
 git clone https://github.com/OmenP007/SequoiaDock.git
 cd SequoiaDock
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
+
+Prefer Visual Studio, Rider, or `dotnet build`? Open **`SequoiaDock.csproj`** (`net48`) directly for full IDE IntelliSense and debugging support.
 
 ### Restoring the Native Windows 11 Taskbar
 SequoiaDock automatically restores your Windows 11 taskbar on exit, logoff, or crash. You can also restore it anytime via:
